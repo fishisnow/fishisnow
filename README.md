@@ -25,10 +25,6 @@
 > 完全基于浏览器客户端的 pdf to md & md to pdf 转换器  
 👉 https://mdpdf.net
 
-#### 🔹 股市望远镜
-> 记录你的投资灵感，交易复盘，当天实时市场概况  
-👉 https://invest.fishisnow.cn
-
 #### 🔹 Midscene Browser
 > 让 AI 替您操作浏览器的插件  
 👉 https://chromewebstore.google.com/detail/midscene-browser/nfpeeekdhenglhecglicddgmjiepbcph
