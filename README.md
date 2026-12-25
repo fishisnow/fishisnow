@@ -18,7 +18,7 @@
 👉 https://pixae.app
 
 #### 🔹 livermore
-> 本地投研 Agent 
+> 本地投研 Agent  
 👉 https://www.fishisnow.cn/livermore/
 
 #### 🔹 Square Face Generator
