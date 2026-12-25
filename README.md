@@ -17,6 +17,10 @@
 > AI 图片视频一站式创作平台  
 👉 https://pixae.app
 
+#### 🔹 livermore
+> 本地投研 Agent 
+👉 https://www.fishisnow.cn/livermore/
+
 #### 🔹 Square Face Generator
 > 一个复古 flash 技术的头像生成器现代重制版  
 👉 https://squareface.me
